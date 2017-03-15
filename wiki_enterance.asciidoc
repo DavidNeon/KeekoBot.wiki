@@ -1,0 +1,13 @@
+****Welcome to the KeekoBot wiki!
+
+
+----
+----
+It is said that the KeekoBot Wiki was created out of fin air..
+----
+
+----
+
+++console.log=Wiki Info:++
+
+The Wiki information has alot of good information! Give it a look
